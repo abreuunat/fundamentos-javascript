@@ -5,4 +5,4 @@ function converterNomeCompleto(nomeCompleto) {
     return '${iniciais} ${ultimoNome}';
 }
 
-console.log(converterNomeCompleto("fulano de tal"));
+console.log(converterNomeCompleto("Natalia de Abreu Silva"));
